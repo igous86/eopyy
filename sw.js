@@ -1,6 +1,6 @@
 // Αποθηκεύει μόνο τα αρχεία της εφαρμογής για χρήση χωρίς ίντερνετ.
 // Δεν βλέπει και δεν στέλνει ποτέ τα οικονομικά δεδομένα.
-const V='eopyy-v1';
+const V='eopyy-v2';
 const FILES=['./','./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png','./apple-touch-icon.png'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(V).then(c=>c.addAll(FILES)).then(()=>self.skipWaiting()))});
 // Σβήνει μόνο παλιές δικές της εκδόσεις, όχι την cache του Ταμείου.
